@@ -110,7 +110,7 @@ export const spcKielcePreset: SitePreset = {
   heroHeadline: "Serwis i naprawa pomp ciepła",
   heroBullets: [
     "Każda marka, każda usterka. 1 rok gwarancji po naprawie.",
-    "Działamy od 2013 roku. Szybka reakcja na zgłoszenia w Kielce i okolicach.",
+    "Szybka reakcja na zgłoszenia w Kielcach i okolicy.",
   ],
   footerTagline: "Serwis i naprawa pomp ciepła",
   servicesSectionSubtitle:

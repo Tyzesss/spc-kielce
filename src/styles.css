@@ -311,6 +311,15 @@
     text-transform: uppercase;
   }
 
+  .site-logo-text {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    font-size: 1.375rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--foreground);
+    margin-left: -0.125rem;
+  }
+
   .btn-cta {
     display: inline-flex;
     align-items: center;
