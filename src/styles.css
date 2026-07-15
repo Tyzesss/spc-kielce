@@ -60,36 +60,36 @@
   --card-foreground: oklch(0.96 0.012 252);
   --popover: oklch(0.17 0.04 252);
   --popover-foreground: oklch(0.96 0.012 252);
-  --primary: oklch(0.50 0.14 252);
+  --primary: oklch(0.52 0.21 29);
   --primary-foreground: oklch(0.99 0 0);
   --secondary: oklch(0.14 0.035 252);
   --secondary-foreground: oklch(0.92 0.02 252);
   --muted: oklch(0.15 0.032 252);
   --muted-foreground: oklch(0.68 0.04 252);
-  --accent: oklch(0.62 0.16 252);
+  --accent: oklch(0.62 0.20 29);
   --accent-foreground: oklch(0.11 0.032 252);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(1 0 0 / 0.12);
   --input: oklch(0.20 0.04 252);
-  --ring: oklch(0.62 0.16 252);
+  --ring: oklch(0.62 0.20 29);
 
-  /* Brand palette — dostosuj do klienta */
-  --brand-deep: oklch(0.09 0.03 252);
-  --brand-navy: oklch(0.16 0.05 252);
-  --brand-teal: oklch(0.47 0.13 252);
-  --brand-cyan: oklch(0.62 0.16 252);
-  --brand-ice: oklch(0.18 0.04 252);
+  /* Brand palette — SPC POLSKA (#c41f0b) */
+  --brand-deep: oklch(0.09 0.03 29);
+  --brand-navy: oklch(0.16 0.05 29);
+  --brand-teal: oklch(0.48 0.18 29);
+  --brand-cyan: oklch(0.62 0.20 29);
+  --brand-ice: oklch(0.18 0.04 29);
 
   /* CTA */
-  --cta: oklch(0.50 0.14 252);
-  --cta-hover: oklch(0.56 0.15 252);
+  --cta: oklch(0.52 0.21 29);
+  --cta-hover: oklch(0.58 0.22 29);
   --cta-foreground: oklch(0.99 0 0);
 
   --gradient-hero: linear-gradient(
     135deg,
-    oklch(0.09 0.03 252) 0%,
-    oklch(0.14 0.05 252) 52%,
+    oklch(0.09 0.03 29) 0%,
+    oklch(0.14 0.05 29) 52%,
     oklch(0.11 0.032 252) 100%
   );
   --gradient-cool: linear-gradient(180deg, oklch(0.13 0.035 252) 0%, oklch(0.11 0.032 252) 100%);

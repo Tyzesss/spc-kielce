@@ -1,15 +1,17 @@
 import { defaultPreset } from "./default";
+import { spcKielcePreset } from "./spc-kielce";
 import type { SitePreset } from "./types";
 
-export type PresetId = "default";
+export type PresetId = "default" | "spc-kielce";
 
 export const PRESETS: Record<PresetId, SitePreset> = {
   default: defaultPreset,
+  "spc-kielce": spcKielcePreset,
 };
 
 export const PRESET_IDS = Object.keys(PRESETS) as PresetId[];
 
-const DEFAULT_PRESET_ID: PresetId = "default";
+const DEFAULT_PRESET_ID: PresetId = "spc-kielce";
 
 export function getActivePreset(): SitePreset {
   const raw = import.meta.env.VITE_CITY_PRESET as string | undefined;

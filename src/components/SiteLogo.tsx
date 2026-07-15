@@ -9,16 +9,16 @@ type SiteLogoProps = {
 export function SiteLogo({ className, imageClassName }: SiteLogoProps) {
   if (LOGO_URL) {
     return (
-      <span className={cn("flex items-center gap-2.5", className)}>
+      <span className={cn("inline-flex items-center gap-1.5", className)}>
         <img
           src={LOGO_URL}
           alt={LOGO_INCLUDES_NAME ? SITE_NAME : ""}
-          className={cn("h-9 w-auto max-w-[140px] object-contain", imageClassName)}
-          width={160}
-          height={36}
+          className={cn("h-14 w-14 shrink-0 object-contain", imageClassName)}
+          width={56}
+          height={56}
         />
         {!LOGO_INCLUDES_NAME ? (
-          <span className="font-bold tracking-tight text-foreground">{SITE_NAME}</span>
+          <span className="text-lg font-extrabold tracking-tight text-foreground">{SITE_NAME}</span>
         ) : (
           <span className="sr-only">{SITE_NAME}</span>
         )}

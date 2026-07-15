@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://twoja-domena.pl/sitemap.xml
+Sitemap: https://serwis-pompyciepla.pl/sitemap.xml
